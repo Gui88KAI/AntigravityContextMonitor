@@ -1,0 +1,8 @@
+# Build output
+*.exe
+*.pdb
+
+# Local runtime state & logs
+config.json
+last_compact.log
+*.log
